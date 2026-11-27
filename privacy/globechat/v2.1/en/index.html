@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy | GlobeChat</title>
+<style>body{margin:0;background:#fff;color:#1d1b29;font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}h1{font-size:1.6em;margin:.4em 0}h2{font-size:1.12em;margin:1.6em 0 .4em}ul,ol{padding-left:1.2em}li{margin:.3em 0}a{color:#4b3fa0;word-break:break-all}.meta{color:#555;font-size:.92em}nav{text-align:right;font-size:.95em}table{border-collapse:collapse;width:100%;font-size:.92em;margin:.6em 0 1em}th,td{border:1px solid #ddd;padding:.45em .5em;vertical-align:top;text-align:left}th{background:#f6f5fb}p.note{background:#f6f5fb;padding:.7em .9em;border-radius:8px}</style>
+</head>
+<body><main>
+<nav><a href="../" hreflang="ko">한국어</a> · <a href="../../child-safety/en/">Child Safety Standards</a> · <a href="../../delete/">Account deletion</a> · <a href="../../v2/en/">Previous version (v2)</a> · <a href="../../v1/en/">v1</a></nav>
+<h1>Privacy Policy</h1>
+<div class="meta">
+<div>App: GlobeChat · Package: com.wafflelabs.globechat</div>
+<div>Operator: WaffleLabs</div>
+<div>Version: 2.1 · Effective date: 2026-11-27 (applies from app 0.3.0; marked items from the version shown)</div>
+<div>URL: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/globechat/en/">https://yu815kr-del.github.io/wafflelabs/privacy/globechat/en/</a> · Permanent link to this version: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/globechat/v2.1/en/">…/privacy/globechat/v2.1/en/</a></div>
+<div>Previous versions: <a href="../../v2/en/">v2.0 (2026-11-27)</a> · <a href="../../v1/en/">v1 (effective 2026-11-14)</a></div>
+</div>
+<p>WaffleLabs (“we”) operates the GlobeChat app (“the app”). This policy describes only the data the app actually processes.</p>
+
+<section><h2>1. Data we process</h2>
+<table>
+<thead><tr><th>Data</th><th>Where</th><th>Purpose</th><th>Retention (target)</th></tr></thead>
+<tbody>
+<tr><td>Google account identifier (Firebase user ID), Google account email and name (passed by Google to Firebase Authentication at sign-in)</td><td>Firebase Authentication</td><td>Sign-in, account identification, identifying the subject of reports, blocks and restrictions</td><td>Until account deletion</td></tr>
+<tr><td>Public profile: nickname, country (set by the app as described in section 2), language, interests (up to 5), character number and background color, one-line bio (up to 60 characters, optional), languages you are learning and level (up to 3, optional), profile background number, month joined, visibility settings (whether partners see your language, bio, interests and month joined)</td><td>Firestore users; copies of the items you made public in queue and chat documents</td><td>Showing your profile to partners, matching</td><td>Profile: until account deletion / copies in chat documents: chat record period</td></tr>
+<tr><td>Matching queue data: mode (video, text, both), waiting state, time, a copy of your public profile, <strong>widening step (0–2) and chosen topic (from 0.3.0)</strong></td><td>Firestore queue</td><td>Random matching, trying similar partners first and widening the search when the wait is long, topic rooms</td><td>Deleted on match; leftovers 1 day</td></tr>
+<tr><td>Chat records: both participants' IDs, video/text mode, start/end time, who ended and why, undo request/answer, a flag for chats opened by Meet again (via, from 0.3.0)</td><td>Firestore matches</td><td>Connecting chats, undo, Meet again, reviewing reports</td><td>90 days (1 year for chats you reported)</td></tr>
+<tr><td>Connection signaling (WebRTC SDP and ICE candidates, which include IP addresses)</td><td>Firestore matches/…/sig</td><td>Direct connection between the two devices</td><td>1 day</td></tr>
+<tr><td>Text messages (up to 500 characters, sender ID, time) and in-chat signals: question cards and quick-request sentences, reactions (such as hearts), status notices (away, back, consent to switch to video, etc.)</td><td>Firestore matches/…/msg</td><td>Delivering text chats and chat helper features</td><td>90 days (1 year for chats you reported)</td></tr>
+<tr><td>Block list (blocked person's ID, time)</td><td>Firestore users/{my ID}/blocks and on device</td><td>Not matching you with people you blocked</td><td>Until you unblock or delete your account</td></tr>
+<tr><td>Reports (reporter and target IDs, chat ID, reason, optional note up to 300 characters, time)</td><td>Firestore reports</td><td>Reviewing rule violations, safety actions</td><td>1 year (365 days)</td></tr>
+<tr><td>Restriction record (end time, reason), written by us</td><td>Firestore users</td><td>Restricting use after rule violations</td><td>Until the restriction ends or the account is handled</td></tr>
+<tr><td>Appeals (your ID, text of 10–1000 characters, reason, restriction end time, status, time)</td><td>Firestore appeals</td><td>Receiving and handling appeals against restrictions</td><td>Until account deletion (while restricted, until the appeal is handled)</td></tr>
+<tr><td><strong>Attendance (from 0.3.0)</strong>: date (yyyymmdd), type (chat/review), time recorded, current and best streak, last attendance date</td><td>Firestore users/{my ID}/days, users</td><td>Attendance stamps and streaks</td><td>Until account deletion</td></tr>
+<tr><td><strong>Meet again (from 0.3.0)</strong>: both participants' IDs, each person's consent, original chat ID, expiry (up to 7 days), time each person tapped “Open chat”, ID of the newly opened chat</td><td>Firestore reconnect</td><td>Reconnecting only when both people want to</td><td>7 days (not used after expiry); may remain until auto-deletion, as explained below</td></tr>
+<tr><td><strong>Invites (from 0.3.0)</strong>: your invite code (8 characters) and its owner ID; if you joined through an invite link, the code used, inviter ID, invitee ID and time</td><td>Firestore invites, inviteClaims, users</td><td>Invite links, showing the inviter how many people joined</td><td>Until account deletion</td></tr>
+<tr><td><strong>Install source (from 0.3.0)</strong>: the source name attached to the install link (e.g. channel and topic; lowercase letters, digits and underscores, up to 32 characters; no personally identifying data)</td><td>Firestore users</td><td>Counting sign-ups per source, suggesting a first topic</td><td>Until account deletion</td></tr>
+</tbody>
+</table>
+<p class="note">The app writes an expiry time on each document (queue and signaling 1 day, chat records and messages 90 days, reports and reported chats 1 year). As of the effective date, Firestore time-to-live (TTL) auto-deletion is not enabled. Instead, when a chat participant uses the app, the app deletes that person's expired chat records, messages and signaling, and their own queue entry, at most once a day. If neither participant uses the app, expired records — as well as Meet again records and reports involving other people — may remain until we delete them or turn on auto-deletion. To request earlier deletion, email <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>.</p>
+</section>
+
+<section><h2>2. Data kept only on your device</h2>
+<ul>
+<li><strong>Date of birth</strong>: when you pick it on the wheel, the app only checks on the device whether you are 18 or older. The date itself is never saved or sent. Only the result is stored on the device. If you are found to be under 18, a “restricted” flag stays on the device; it is not removed by deleting your account, only by clearing app data or reinstalling.</li>
+<li><strong>Service region check</strong>: done on the device using your Google Play country and SIM country. The app includes the Google Play Billing library for this check, but <strong>has no in-app purchases or payments.</strong> No location permission is used.</li>
+<li><strong>Country shown on your profile</strong>: you do not pick it; the app sets it from the device's SIM country, then the mobile network country (no location permission, country level only). Only the resulting country code is saved on the server as part of your public profile (section 1). If neither is available, it shows as unknown (🌐). Only if we turn it on through remote settings, a device with neither SIM nor mobile network makes one request to Cloudflare (www.cloudflare.com/cdn-cgi/trace) and uses only the country code in the response; the IP address is not saved (this feature is off as of the effective date).</li>
+<li>Recent chats (last 7 days, up to 20 people; from app 0.3.0.1 — earlier versions keep the last 24 hours), number of chats and countries met, country stamps and passport, your “good/okay” answer after a chat, expression notebook, review cards, phrase of the day and new words seen in chats, display, sound and data-saver settings, remaining undo count, usage estimates.</li>
+<li><strong>From 0.3.0</strong>: the topic list (fetched once a day and cached), dates for showing attendance stamps (last 14 days), and the state of the Meet again screen.</li>
+</ul>
+</section>
+
+<section><h2>3. Video and audio</h2>
+<ul>
+<li>Video and audio go directly between the two devices (P2P, WebRTC). They never pass through or are stored or recorded on our servers. They are encrypted in transit with the WebRTC standard (DTLS-SRTP).</li>
+<li>To set up the direct connection, the app uses public STUN servers (Google: stun.l.google.com, stun1.l.google.com / Cloudflare: stun.cloudflare.com). Your device's IP address is visible to the STUN server and to your chat partner. The signaling in section 1 also contains IP addresses.</li>
+<li>On networks where a direct connection fails, the call may pass through a TURN relay server (Cloudflare), only when we have configured one. Relayed media stays encrypted, so the relay cannot see or hear it, but it can see IP addresses.</li>
+<li>Camera and microphone permissions are requested only when you first start a video chat, never for text-only chats.</li>
+<li>The screen is covered for about 1.5 seconds right after connecting. This is not video analysis; the app does not analyze video content.</li>
+</ul>
+</section>
+
+<section><h2>4. Translation</h2>
+<p>Your partner's messages are translated on this device with Google ML Kit. Chat text is not sent to a translation server. Language model files (about 30 MB per language pair) are downloaded from Google servers, and when translation is used ML Kit may send Google diagnostic data such as device and app info, an installation identifier, performance metrics and the language pair.</p>
+</section>
+
+<section><h2>5. Visible to others</h2>
+<ul>
+<li>To your chat partner: nickname, country, character, the items you made public (language, bio, languages you are learning, interests, month joined), your video and audio (video mode), the messages and in-chat signals you send (text mode), and your IP address (signaling).</li>
+<li><strong>Meet again</strong>: if only one person taps it, the other is not notified. “Meet again available” is shown only when both people have tapped it.</li>
+<li><strong>Invites</strong>: the inviter sees only how many people joined through their link, not who.</li>
+<li>When you share an invite link, passport card or recommendation link yourself, it goes to the app you choose (a messenger, etc.) and follows that app's policy.</li>
+<li>Reports and appeals are not visible to the other person and cannot be read in the app by anyone except the author; only we review them.</li>
+</ul>
+</section>
+
+<section><h2>6. Service providers / international transfer</h2>
+<table>
+<thead><tr><th>Recipient</th><th>What</th><th>Location</th></tr></thead>
+<tbody>
+<tr><td>Google LLC (Firebase Authentication, Cloud Firestore, Firebase Installations, Firebase Remote Config)</td><td>Sign-in, storing the data in section 1, fetching app settings (Firebase installation ID and info such as app version and device language/country settings)</td><td>Firestore: Seoul, Republic of Korea (asia-northeast3). Other Firebase services: Google global infrastructure</td></tr>
+<tr><td>Google LLC (ML Kit)</td><td>Translation model downloads, diagnostic data (section 4)</td><td>Google global infrastructure</td></tr>
+<tr><td>Google LLC, Cloudflare, Inc. (public STUN; TURN relay when configured)</td><td>IP address during connection</td><td>Each company's global infrastructure</td></tr>
+<tr><td>Google Play</td><td>No payments. Play country lookup; in-app review prompt (In-App Review); <strong>in-app updates (from 0.3.0)</strong>: asks the Play Store app on the device whether a new version exists and downloads it; <strong>install source (from 0.3.1, Play Install Referrer)</strong>: on first launch, reads once from the Play Store app the referrer value of the link the app was installed from, and saves only an invite code (inv_…) or install source (src_…) as in section 1; other values are not saved</td><td>On the device via the Play Store app (the only data sent to our servers is what section 1 lists)</td></tr>
+</tbody>
+</table>
+<p>We use no advertising SDKs and no analytics or tracking tools, and we do not sell data. There are currently no in-app purchases.</p>
+</section>
+
+<section><h2>7. Your rights and deletion</h2>
+<ul>
+<li>Settings → Delete account immediately deletes your profile (including attendance streak, invite code and install source), block list, attendance records, your invite code, your “invited by” record, your matching-queue entry, your appeal (when you are not restricted) and your Firebase sign-in account. Recent chats and history on this device are also deleted (the “restricted” flag in section 2 remains).</li>
+<li>After account deletion, chat records, text messages, signaling, reports and Meet again records remain for the other participant and for safety review. Target retention is shown above, but as explained in section 1, auto-deletion is currently off, so they may remain longer. While you are restricted, your profile record may remain until the restriction is handled.</li>
+<li>If you do not have the app or cannot delete in the app, follow the <a href="../../delete/">account deletion page</a>, or email <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a> to request access, correction, deletion or suspension of processing.</li>
+<li>“Send feedback” and appeal emails are sent from your own email app; the subject includes the app version (appeal emails include information to identify your account).</li>
+<li>Data stored only on your device is removed when you uninstall the app.</li>
+</ul>
+</section>
+
+<section><h2>8. Children</h2>
+<p>GlobeChat is only for people aged 18 or older. Anyone found to be under 18 cannot use it, and users who seem to be minors can be reported with the reason “Looks like a minor”. Our zero-tolerance standards against child sexual abuse and exploitation (CSAE) and our reporting process are in the <a href="../../child-safety/en/">Child Safety Standards</a>.</p>
+</section>
+
+<section><h2>9. Security</h2>
+<p>Encryption in transit (HTTPS/TLS, WebRTC DTLS-SRTP); Firestore security rules allow reads and writes only by the owner or chat participants; reports cannot be read in the app; invite codes cannot be listed. No internet transmission can be guaranteed to be completely secure.</p>
+</section>
+
+<section><h2>10. Changes</h2>
+<p>When we change this policy, we post it on this page with a version and effective date and keep earlier versions at their own addresses. We announce important changes in the app or the store listing.</p>
+<p>v2.1 (2026-11-27): recent chats retention corrected from “last 24 hours” to “last 7 days (up to 20 people)” to match app 0.3.0.1.</p>
+<p>Main changes in v2 (2026-11-27): added public profile items (bio, languages you are learning, background, month joined, visibility) and how your country is set, in-chat signals, restrictions and appeals, ML Kit translation, Remote Config, Cloudflare STUN/TURN, in-app review prompt, and the app's own cleanup of expired records (items added in app 0.1.x–0.2.5); added 0.3.0 queue widening and topic rooms, attendance, Meet again, invites, install source, Google Play in-app updates, and 0.3.1 Play install referrer.</p>
+</section>
+
+<section><h2>11. Contact</h2>
+<p>WaffleLabs · Email: <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a></p>
+</section>
+</main></body>
+</html>

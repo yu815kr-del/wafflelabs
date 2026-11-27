@@ -8,14 +8,14 @@
 <style>body{margin:0;background:#fff;color:#1d1b29;font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}h1{font-size:1.6em;margin:.4em 0}h2{font-size:1.12em;margin:1.6em 0 .4em}ul,ol{padding-left:1.2em}li{margin:.3em 0}a{color:#4b3fa0;word-break:break-all}.meta{color:#555;font-size:.92em}nav{text-align:right;font-size:.95em}table{border-collapse:collapse;width:100%;font-size:.92em;margin:.6em 0 1em}th,td{border:1px solid #ddd;padding:.45em .5em;vertical-align:top;text-align:left}th{background:#f6f5fb}p.note{background:#f6f5fb;padding:.7em .9em;border-radius:8px}</style>
 </head>
 <body><main>
-<nav><a href="../" hreflang="ko">한국어</a> · <a href="../child-safety/en/">Child Safety Standards</a> · <a href="../delete/">Account deletion</a> · <a href="../v1/en/">Previous version (v1)</a></nav>
+<nav><a href="../" hreflang="ko">한국어</a> · <a href="../child-safety/en/">Child Safety Standards</a> · <a href="../delete/">Account deletion</a> · <a href="../v2/en/">Previous version (v2)</a> · <a href="../v1/en/">v1</a></nav>
 <h1>Privacy Policy</h1>
 <div class="meta">
 <div>App: GlobeChat · Package: com.wafflelabs.globechat</div>
 <div>Operator: WaffleLabs</div>
-<div>Version: 2.0 · Effective date: 2026-11-27 (applies from app 0.3.0; marked items from the version shown)</div>
-<div>URL: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/globechat/en/">https://yu815kr-del.github.io/wafflelabs/privacy/globechat/en/</a> · Permanent link to this version: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/globechat/v2/en/">…/privacy/globechat/v2/en/</a></div>
-<div>Previous version: <a href="../v1/en/">v1 (effective 2026-11-14)</a></div>
+<div>Version: 2.1 · Effective date: 2026-11-27 (applies from app 0.3.0; marked items from the version shown)</div>
+<div>URL: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/globechat/en/">https://yu815kr-del.github.io/wafflelabs/privacy/globechat/en/</a> · Permanent link to this version: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/globechat/v2.1/en/">…/privacy/globechat/v2.1/en/</a></div>
+<div>Previous versions: <a href="../v2/en/">v2.0 (2026-11-27)</a> · <a href="../v1/en/">v1 (effective 2026-11-14)</a></div>
 </div>
 <p>WaffleLabs (“we”) operates the GlobeChat app (“the app”). This policy describes only the data the app actually processes.</p>
 
@@ -47,7 +47,7 @@
 <li><strong>Date of birth</strong>: when you pick it on the wheel, the app only checks on the device whether you are 18 or older. The date itself is never saved or sent. Only the result is stored on the device. If you are found to be under 18, a “restricted” flag stays on the device; it is not removed by deleting your account, only by clearing app data or reinstalling.</li>
 <li><strong>Service region check</strong>: done on the device using your Google Play country and SIM country. The app includes the Google Play Billing library for this check, but <strong>has no in-app purchases or payments.</strong> No location permission is used.</li>
 <li><strong>Country shown on your profile</strong>: you do not pick it; the app sets it from the device's SIM country, then the mobile network country (no location permission, country level only). Only the resulting country code is saved on the server as part of your public profile (section 1). If neither is available, it shows as unknown (🌐). Only if we turn it on through remote settings, a device with neither SIM nor mobile network makes one request to Cloudflare (www.cloudflare.com/cdn-cgi/trace) and uses only the country code in the response; the IP address is not saved (this feature is off as of the effective date).</li>
-<li>Recent chats (last 24 hours, up to 20 people), number of chats and countries met, country stamps and passport, your “good/okay” answer after a chat, expression notebook, review cards, phrase of the day and new words seen in chats, display, sound and data-saver settings, remaining undo count, usage estimates.</li>
+<li>Recent chats (last 7 days, up to 20 people; from app 0.3.0.1 — earlier versions keep the last 24 hours), number of chats and countries met, country stamps and passport, your “good/okay” answer after a chat, expression notebook, review cards, phrase of the day and new words seen in chats, display, sound and data-saver settings, remaining undo count, usage estimates.</li>
 <li><strong>From 0.3.0</strong>: the topic list (fetched once a day and cached), dates for showing attendance stamps (last 14 days), and the state of the Meet again screen.</li>
 </ul>
 </section>
@@ -109,6 +109,7 @@
 
 <section><h2>10. Changes</h2>
 <p>When we change this policy, we post it on this page with a version and effective date and keep earlier versions at their own addresses. We announce important changes in the app or the store listing.</p>
+<p>v2.1 (2026-11-27): recent chats retention corrected from “last 24 hours” to “last 7 days (up to 20 people)” to match app 0.3.0.1.</p>
 <p>Main changes in v2 (2026-11-27): added public profile items (bio, languages you are learning, background, month joined, visibility) and how your country is set, in-chat signals, restrictions and appeals, ML Kit translation, Remote Config, Cloudflare STUN/TURN, in-app review prompt, and the app's own cleanup of expired records (items added in app 0.1.x–0.2.5); added 0.3.0 queue widening and topic rooms, attendance, Meet again, invites, install source, Google Play in-app updates, and 0.3.1 Play install referrer.</p>
 </section>
 
