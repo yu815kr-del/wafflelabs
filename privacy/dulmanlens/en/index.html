@@ -13,8 +13,8 @@
 <div class="meta">
 <div>App: 둘만의렌즈 (Dulman Lens) · Package: com.wafflelabs.dulmanlens</div>
 <div>Operator: WaffleLabs</div>
-<div>Applies to version: 0.3.7 (vc15)</div>
-<div>Effective date: 2026-11-14</div>
+<div>Applies to version: 0.3.9 (vc17) and later</div>
+<div>Effective date: 2026-12-11 (updated)</div>
 <div>URL: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/dulmanlens/">https://yu815kr-del.github.io/wafflelabs/privacy/dulmanlens/</a></div>
 </div>
 <p>WaffleLabs (“we”) operates the Dulman Lens app (the “App”) and describes only the information the App actually processes.</p>
@@ -76,9 +76,10 @@
 <tr><td>USE_BIOMETRIC</td><td>App lock with fingerprint or face unlock</td></tr>
 <tr><td>INTERNET, ACCESS_NETWORK_STATE</td><td>Firebase (pairing, chat, signaling), P2P connections, offline status</td></tr>
 <tr><td>POST_NOTIFICATIONS</td><td>Local notifications (new messages, received photos, missed calls)</td></tr>
+<tr><td>Advertising ID (com.google.android.gms.permission.AD_ID)</td><td>Showing and measuring Google AdMob ads and preventing ad fraud (used by the ads SDK)</td></tr>
 </tbody>
 </table>
-<p>The App does not use location, contacts, photo-library read, or advertising ID (AD_ID) permissions. Libraries for WorkManager, Firebase, ML Kit, and biometrics may merge additional permissions at install time, such as wake lock, receive boot completed, foreground service, fingerprint (older Android), or Google services read. The App itself does not start a foreground service.</p>
+<p>The App does not use location, contacts, or photo-library read permissions. The advertising ID (AD_ID) permission is used by the Google Mobile Ads SDK (AdMob) for ads. Libraries for WorkManager, Firebase, ML Kit, and biometrics may merge additional permissions at install time, such as wake lock, receive boot completed, foreground service, fingerprint (older Android), or Google services read. The App itself does not start a foreground service.</p>
 </section>
 
 <section><h2>6. Processors, ads, and payments</h2>
@@ -88,9 +89,17 @@
 <tr><td>Google LLC (Firebase Authentication, Cloud Firestore)</td><td>Anonymous sign-in and the data in section 1</td><td>Firestore: Seoul region (asia-northeast3). Firebase Authentication: Google’s global infrastructure</td></tr>
 <tr><td>Google LLC (public STUN servers)</td><td>IP address and port when connecting</td><td>Google’s global infrastructure</td></tr>
 <tr><td>Google LLC (ML Kit face detection)</td><td>On-device face detection. The App does not send face data</td><td>Processing is on-device. Any technical data from the Google library follows Google’s policies</td></tr>
+<tr><td>Google LLC (Google AdMob, Google Mobile Ads SDK · User Messaging Platform, UMP)</td><td>Serving banner and interstitial ads; for ad delivery, measurement, and fraud prevention: device identifiers such as the advertising ID (AD_ID) and app set ID, IP address (which may be used to estimate approximate location), interactions such as ad impressions and clicks, app/SDK performance diagnostics, and consent status</td><td>Google’s global infrastructure</td></tr>
 </tbody>
 </table>
-<p>We do not sell data or share it with third parties for advertising or analytics. <strong>There is no ads SDK, analytics SDK, in-app billing library, or AD_ID permission.</strong> The Firebase SDK may send technical information (such as SDK version and platform heartbeats) to Google.</p>
+<p>We do not sell your data. <strong>There is no analytics SDK or in-app billing library.</strong> The Firebase SDK may send technical information (such as SDK version and platform heartbeats) to Google.</p>
+<p><strong>Ads (Google AdMob):</strong> The App includes the Google Mobile Ads SDK (AdMob) to show ads and the Google User Messaging Platform (UMP) SDK to manage consent, and it uses the advertising ID (AD_ID) permission.</p>
+<ul>
+<li><strong>Where ads appear:</strong> An adaptive banner ad appears at the bottom of the home screen. An interstitial ad may appear once when you return to the home screen after viewing a saved result 3 times; it is not shown during the first 2 minutes after the App starts, and interstitials are at least 5 minutes apart. No ads are shown on the chat, call, gallery, or camera screens.</li>
+<li><strong>Information Google may process:</strong> Google states that the AdMob SDK automatically collects and shares, for advertising, analytics, and fraud-prevention purposes, your IP address (which may be used to estimate your general location), user interactions such as app launches, taps, and ad impressions and clicks, app and SDK performance diagnostic information, and device identifiers such as the advertising ID and app set ID, and that this data is encrypted in transit (<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">https://developers.google.com/admob/android/privacy/play-data-disclosure</a>). The App does not pass your photos, videos, chat content, call content, or pairing information to the ads SDK. Processing follows the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" rel="noopener">Google’s advertising policies</a> (https://policies.google.com/technologies/ads); how Google uses information from sites or apps that use its services is described at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
+<li><strong>Consent (UMP):</strong> UMP checks whether your region requires consent and stores your choice on the device. If UMP determines that consent is required, a consent form appears when the App starts, and in regions where privacy options are required, an “광고 개인정보 설정” (ad privacy settings) button appears at the bottom of the home screen so you can change your choice. If consent cannot be obtained, the App still works and only ads are skipped.</li>
+<li><strong>Advertising ID and personalized ads:</strong> You can reset or delete your advertising ID or turn off personalized ads in your device settings (for example, Settings → Google → Ads, or Privacy → Ads). Menu names may vary by device and OS version.</li>
+</ul>
 <p class="note">The UI still shows a locked “Retro pack” message that mentions a price. There is no purchase or payment feature; those presets simply cannot be saved.</p>
 </section>
 

@@ -13,8 +13,8 @@
 <div class="meta">
 <div>앱: 둘만의렌즈 · 패키지: com.wafflelabs.dulmanlens</div>
 <div>운영자: 와플랩스 (WaffleLabs)</div>
-<div>적용 버전: 0.3.7 (vc15)</div>
-<div>시행일: 2026-11-14</div>
+<div>적용 버전: 0.3.9 (vc17) 이상</div>
+<div>시행일: 2026-12-11 (개정)</div>
 <div>게시 주소: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/dulmanlens/">https://yu815kr-del.github.io/wafflelabs/privacy/dulmanlens/</a></div>
 </div>
 <p>와플랩스(이하 “운영자”)는 둘만의렌즈 앱(이하 “앱”)을 운영하며, 앱이 실제로 처리하는 정보만 아래와 같이 안내합니다.</p>
@@ -76,9 +76,10 @@
 <tr><td>USE_BIOMETRIC</td><td>앱 잠금(지문·얼굴 인증)</td></tr>
 <tr><td>INTERNET, ACCESS_NETWORK_STATE</td><td>Firebase(짝·채팅·신호), P2P 연결, 오프라인 표시</td></tr>
 <tr><td>POST_NOTIFICATIONS</td><td>기기 안 알림(새 메시지·받은 사진·부재중)</td></tr>
+<tr><td>광고 ID(com.google.android.gms.permission.AD_ID)</td><td>Google AdMob 광고 표시·측정·부정행위 방지(광고 SDK가 사용)</td></tr>
 </tbody>
 </table>
-<p>위치·연락처·사진첩 읽기 권한과 광고 ID(AD_ID) 권한은 없습니다. WorkManager·Firebase·ML Kit·생체 인증 라이브러리가 설치 시 깨우기 잠금, 부팅 완료 수신, 포그라운드 서비스, 지문 권한(구버전), Google 서비스 읽기 같은 권한을 자동으로 넣을 수 있습니다. 앱이 직접 포그라운드 서비스를 띄우지는 않습니다.</p>
+<p>위치·연락처·사진첩 읽기 권한은 없습니다. 광고 ID(AD_ID) 권한은 광고를 위해 Google Mobile Ads SDK(AdMob)가 사용합니다. WorkManager·Firebase·ML Kit·생체 인증 라이브러리가 설치 시 깨우기 잠금, 부팅 완료 수신, 포그라운드 서비스, 지문 권한(구버전), Google 서비스 읽기 같은 권한을 자동으로 넣을 수 있습니다. 앱이 직접 포그라운드 서비스를 띄우지는 않습니다.</p>
 </section>
 
 <section><h2>6. 처리 위탁·국외 이전, 광고·결제</h2>
@@ -88,9 +89,17 @@
 <tr><td>Google LLC (Firebase Authentication, Cloud Firestore)</td><td>익명 로그인, 위 1번 데이터 저장</td><td>Firestore: 대한민국 서울 리전(asia-northeast3). Firebase Authentication: Google 전 세계 인프라</td></tr>
 <tr><td>Google LLC (공개 STUN 서버)</td><td>연결 시 IP 주소·포트</td><td>Google 전 세계 인프라</td></tr>
 <tr><td>Google LLC (ML Kit 얼굴 검출 라이브러리)</td><td>기기 안 얼굴 검출. 앱은 얼굴 데이터를 보내지 않음</td><td>처리는 기기 안. Google 라이브러리의 기술 정보는 Google 정책을 따름</td></tr>
+<tr><td>Google LLC (Google AdMob, Google Mobile Ads SDK · 사용자 메시지 플랫폼 UMP)</td><td>배너·전면 광고 제공, 광고 측정·부정행위 방지를 위한 광고 ID(AD_ID)·앱 세트 ID 등 기기 식별자, IP 주소(대략적 위치 추정에 쓰일 수 있음), 광고 노출·클릭 등 상호작용, 앱·SDK 성능 진단 정보, 동의 상태</td><td>Google 전 세계 인프라</td></tr>
 </tbody>
 </table>
-<p>판매·광고·분석 목적의 제3자 공유는 없습니다. <strong>광고 SDK, 분석 SDK, 인앱결제 라이브러리, 광고 ID(AD_ID) 권한은 없습니다.</strong> Firebase SDK가 기술 정보(SDK 버전·플랫폼 같은 heartbeat)를 Google에 보낼 수 있습니다.</p>
+<p>운영자는 이용자 정보를 판매하지 않습니다. <strong>분석 SDK와 인앱결제 라이브러리는 없습니다.</strong> Firebase SDK가 기술 정보(SDK 버전·플랫폼 같은 heartbeat)를 Google에 보낼 수 있습니다.</p>
+<p><strong>광고(Google AdMob):</strong> 앱에는 광고 표시를 위한 Google Mobile Ads SDK(AdMob)와 동의 관리를 위한 Google 사용자 메시지 플랫폼(UMP) SDK가 포함되어 있고, 광고 ID(AD_ID) 권한을 사용합니다.</p>
+<ul>
+<li><strong>광고 표시 위치:</strong> 홈 화면 아래쪽에 적응형 배너 광고가 표시됩니다. 전면 광고는 저장 결과를 3회 본 뒤 홈으로 돌아올 때 1회 표시될 수 있으며, 앱 실행 후 2분 동안은 표시하지 않고 전면 광고 사이 간격은 5분 이상입니다. 채팅·통화·갤러리·카메라 화면에는 광고를 표시하지 않습니다.</li>
+<li><strong>Google이 처리할 수 있는 정보:</strong> Google은 AdMob이 광고, 분석, 부정행위 방지 목적으로 IP 주소(대략적 위치 추정에 쓰일 수 있음), 앱 실행·탭·광고 노출·클릭 등 상호작용, 앱·SDK 성능 진단 정보, 광고 ID·앱 세트 ID 등 기기 식별자를 자동으로 수집·공유하며 전송 중 암호화한다고 안내합니다(<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">https://developers.google.com/admob/android/privacy/play-data-disclosure</a>). 앱은 사진·영상, 채팅 내용, 통화 내용, 짝 정보를 광고 SDK에 넘기지 않습니다. 처리는 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/ads" rel="noopener">Google 광고 정책</a>(https://policies.google.com/technologies/ads)을 따르며, 파트너 사이트에서의 Google 정보 이용은 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a>에서 볼 수 있습니다.</li>
+<li><strong>동의(UMP):</strong> UMP는 동의가 필요한 지역인지 확인하고 이용자의 선택을 기기에 저장합니다. 동의가 필요하다고 판단하면 앱 실행 시 동의 화면이 표시되고, 개인정보 옵션이 필요한 지역에서는 홈 화면 맨 아래에 ‘광고 개인정보 설정’ 버튼이 표시되어 선택을 바꿀 수 있습니다. 동의를 받지 못하면 앱은 그대로 동작하고 광고만 표시하지 않습니다.</li>
+<li><strong>광고 ID와 맞춤 광고:</strong> 기기 설정(예: 설정 → Google → 광고, 또는 개인정보 보호 → 광고)에서 광고 ID를 재설정·삭제하거나 맞춤 광고를 끌 수 있습니다. 메뉴 이름은 기기·OS 버전에 따라 다를 수 있습니다.</li>
+</ul>
 <p class="note">화면에는 아직 결제와 연결되지 않은 ‘레트로 팩’ 잠금 안내(금액 문구 포함)가 있습니다. 구매·결제 기능은 없으며, 해당 프리셋으로는 저장할 수 없습니다.</p>
 </section>
 
