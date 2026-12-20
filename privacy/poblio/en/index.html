@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy | Poblio</title>
+<style>body{margin:0;background:#fff;color:#1d1b29;font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}h1{font-size:1.6em;margin:.4em 0}h2{font-size:1.12em;margin:1.6em 0 .4em}ul{padding-left:1.2em}li{margin:.3em 0}a{color:#3D4FB8;word-break:break-all}.meta{color:#555;font-size:.92em}nav{text-align:right;font-size:.95em}</style>
+</head>
+<body><main>
+<nav><a href="../" hreflang="ko">한국어</a> · <a href="../delete/">Account deletion</a></nav>
+<h1>Privacy Policy</h1>
+<div class="meta">
+<div>App: Poblio · Package: com.wafflelabs.poblio</div>
+<div>Operator: WaffleLabs (individual developer)</div>
+<div>Effective date: 2026-12-20 · Last updated: 2026-12-20 (for app version 0.3.0)</div>
+<div>Published at: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/poblio/en/">https://yu815kr-del.github.io/wafflelabs/privacy/poblio/en/</a></div>
+</div>
+<p>WaffleLabs (“we”, “the operator”) explains below how information is handled in the messenger app “Poblio” (“the App”) published on Google Play.</p>
+
+<section><h2>1. Accounts and sign-in</h2>
+<p>To use the App you sign in with Google (one tap) or sign up / sign in with an email address and password. If you choose the offline preview without signing in, you only see a preview that does not connect to the server. Sign-in and account management are handled by Google Firebase Authentication. Passwords for email accounts are stored by Firebase; we cannot see your password.</p>
+</section>
+
+<section><h2>2. Information stored on the server (Google Firebase)</h2>
+<p>The App uses Google Firebase (Authentication, Cloud Firestore) to store the following. We do not operate any server of our own besides Firebase.</p>
+<ul>
+<li><strong>Account and profile:</strong> Firebase user ID, email address, display name, Google profile photo URL (if provided by Google when signing in with Google), whether the account is anonymous, and created/updated times. Profiles can be looked up by signed-in users so that they can find friends by email or name.</li>
+<li><strong>Friend list:</strong> user ID, display name, email, profile photo URL and time added for each friend you add. Only you can see your friend list.</li>
+<li><strong>Chat rooms:</strong> participant IDs and display names, 1:1 or group type, and a preview of the last message (up to 80 characters) with its time.</li>
+<li><strong>Messages:</strong> message text, sender ID and name, time, reply information, reactions, read status, sticker ID, and whether a message was edited or deleted. Messages can be seen only by the chat participants (and by the operator/admins for handling reports and keeping the service safe). In the current version, choosing a photo, video, document or voice memo sends only a text note such as the file name or “[voice memo N sec]”, not the file itself.</li>
+<li><strong>Call records and connection data:</strong> caller and callee IDs and names, call type, status, start and end time, duration, whether a relay server was used, and WebRTC connection data (SDP and ICE candidates, which may include IP addresses) used to connect the two devices.</li>
+<li><strong>Reports:</strong> IDs and names of the reporter and the reported user, room ID, reason, additional details and time. Only the operator (admins) can see reports.</li>
+</ul>
+<p>This information is used only to sign you in, find friends, deliver messages, connect voice and video calls, handle reports and keep the service safe. We do not sell personal information.</p>
+</section>
+
+<section><h2>3. Contacts (optional permission, on-device only)</h2>
+<p>The App asks for the optional Contacts permission (READ_CONTACTS) only when you open “Invite from contacts”. Contact names and phone numbers are used only on your device to pick people to invite. They are never sent to or stored on our servers or Firebase, and the App does not upload contacts to find friends. When sending an SMS invite, the App does not use the SEND_SMS permission; it only opens your default SMS app with the recipient and invite text filled in, and you decide whether to send it.</p>
+<p>If you do not grant the permission, you can still pick contacts one at a time with the system contact picker, or add friends by email/name search or your profile QR code.</p>
+</section>
+
+<section><h2>4. Permissions and device features</h2>
+<ul>
+<li><strong>Microphone (RECORD_AUDIO):</strong> to carry your voice during voice and video calls.</li>
+<li><strong>Camera (CAMERA):</strong> to carry your video during video calls.</li>
+<li><strong>Notifications (POST_NOTIFICATIONS):</strong> may be requested to alert you about new messages and calls.</li>
+<li><strong>Internet and network state:</strong> needed for sign-in, messages and calls.</li>
+</ul>
+<p>Each permission is requested when you use the related feature; if you decline, only that feature is unavailable. The App does not use location, SMS sending, or the advertising ID (AD_ID) permission.</p>
+</section>
+
+<section><h2>5. Calls and on-device storage</h2>
+<p>Voice and video calls connect the two devices with WebRTC, using STUN servers from Cloudflare and Google (and a TURN relay server if configured by the operator). These servers may process network information such as IP addresses while setting up the connection. Call audio and video are delivered to the other person only; we do not record or store them.</p>
+<p>Some settings such as the theme, offline preview data and the built-in stickers are stored on your device. The AES-256 local encrypted backup encrypts backup data with a password you choose and keeps it only on your device; it is not sent to any server. The App does not use Android automatic backup (allowBackup=false).</p>
+</section>
+
+<section><h2>6. Ads</h2>
+<p>Ads are turned off in the current version (0.3.0, ADS_ENABLED=false), and the App does not include an ads SDK (Google AdMob) or the advertising ID permission, so it shows no ads and collects no information for ads. If ads are enabled in the future, we will update this policy first.</p>
+</section>
+
+<section><h2>7. Google services</h2>
+<p>During Google sign-in (Credential Manager), Firebase Authentication, Cloud Firestore and Google Play in-app updates, Google may process account information, IP address and device/app technical information under Google’s policies. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a>. Communication between the App and servers is encrypted with HTTPS/TLS.</p>
+</section>
+
+<section><h2>8. Retention and deleting your account and data</h2>
+<p>Your account and profile are kept until you delete your account.</p>
+<ul>
+<li><strong>In the App:</strong> go to Settings → My account → “Delete account”. Your server profile and sign-in account are deleted and you are signed out. If deleting the sign-in account is postponed because too much time has passed since you signed in, sign in again and delete, or ask us by email.</li>
+<li><strong>Without the App:</strong> email yu815kr@gmail.com as described on the <a href="https://yu815kr-del.github.io/wafflelabs/privacy/poblio/delete/">account deletion page</a>.</li>
+</ul>
+<p>When you delete your account, your profile and sign-in account are removed. Messages you sent and rooms you joined, call records and connection data, your information left in other users’ friend lists, your own friend list, and reports already submitted may remain for the other participants’ chat history and for safety actions. Email us if you want this information deleted. Information stored only on your device is removed when you uninstall the App.</p>
+</section>
+
+<section><h2>9. Age</h2>
+<p>The App is not directed to children. The target age follows the target audience shown on Google Play.</p>
+</section>
+
+<section><h2>10. Contact and changes</h2>
+<p>Questions about privacy or account deletion: <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>. We receive your message and address only if you choose to email us, and use them only to respond. If this policy changes, we will update the date on this page.</p>
+</section>
+</main></body>
+</html>

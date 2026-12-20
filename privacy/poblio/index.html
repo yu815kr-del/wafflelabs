@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>개인정보처리방침 | Poblio</title>
+<style>body{margin:0;background:#fff;color:#1d1b29;font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}h1{font-size:1.6em;margin:.4em 0}h2{font-size:1.12em;margin:1.6em 0 .4em}ul{padding-left:1.2em}li{margin:.3em 0}a{color:#3D4FB8;word-break:break-all}.meta{color:#555;font-size:.92em}nav{text-align:right;font-size:.95em}</style>
+</head>
+<body><main>
+<nav><a href="en/" hreflang="en">English</a> · <a href="delete/">계정 삭제</a></nav>
+<h1>개인정보처리방침</h1>
+<div class="meta">
+<div>앱: Poblio · 패키지: com.wafflelabs.poblio</div>
+<div>운영자: 와플랩스 (WaffleLabs, 개인 개발자 유원재)</div>
+<div>시행일: 2026-12-20 · 최종 수정: 2026-12-20 (앱 0.3.0 기준)</div>
+<div>게시 주소: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/poblio/">https://yu815kr-del.github.io/wafflelabs/privacy/poblio/</a></div>
+</div>
+<p>와플랩스(이하 “운영자”)는 Google Play에 게시하는 메신저 앱 「Poblio」(이하 “앱”)에서 처리되는 정보를 아래와 같이 안내합니다.</p>
+
+<section><h2>1. 계정과 로그인</h2>
+<p>앱을 쓰려면 Google 계정 원탭 로그인 또는 이메일·비밀번호 가입/로그인이 필요합니다. 로그인 없이 ‘오프라인 프리뷰로 둘러보기’를 고르면 서버에 연결하지 않는 미리보기 화면만 볼 수 있습니다. 로그인과 계정 관리는 Google Firebase Authentication이 처리하며, 이메일 계정 비밀번호는 Firebase가 보관하고 운영자는 비밀번호 원문을 볼 수 없습니다.</p>
+</section>
+
+<section><h2>2. 서버(Google Firebase)에 저장되는 정보</h2>
+<p>앱은 Google Firebase(Authentication, Cloud Firestore)를 사용해 다음 정보를 저장합니다. 운영자는 Firebase 외의 자체 서버를 운영하지 않습니다.</p>
+<ul>
+<li><strong>계정·프로필:</strong> Firebase 사용자 ID, 이메일 주소, 표시 이름(닉네임), Google 프로필 사진 주소(Google 로그인 시 Google이 제공한 경우), 익명 여부, 생성·수정 시각. 로그인한 다른 이용자가 이메일이나 이름으로 친구를 찾을 수 있도록 프로필은 로그인한 이용자에게 조회될 수 있습니다.</li>
+<li><strong>친구 목록:</strong> 내가 추가한 친구의 사용자 ID, 표시 이름, 이메일, 프로필 사진 주소, 추가 시각. 내 친구 목록은 본인만 볼 수 있습니다.</li>
+<li><strong>채팅방:</strong> 참여자 ID와 표시 이름, 1:1/그룹 구분, 마지막 메시지 미리보기(최대 80자)와 시각.</li>
+<li><strong>메시지:</strong> 보낸 메시지 내용, 보낸 사람 ID와 이름, 시각, 답장 정보, 반응, 읽음 표시, 스티커 ID, 수정·삭제 여부. 메시지는 대화 참여자(와 신고 처리 등을 위한 운영자·관리자)만 볼 수 있습니다. 사진·동영상·문서 첨부나 음성 메모를 고르면 현재 버전에서는 파일 자체가 아니라 파일 이름이나 “[음성 메모 N초]” 같은 안내 문구만 메시지로 전달됩니다.</li>
+<li><strong>통화 기록·연결 정보:</strong> 음성·영상통화의 건 사람·받은 사람 ID와 이름, 통화 종류, 상태, 시작·종료 시각, 통화 시간, 중계 서버 사용 여부, 두 기기를 연결하기 위한 WebRTC 연결 정보(SDP·ICE 후보, IP 주소가 포함될 수 있음).</li>
+<li><strong>신고:</strong> 신고한 사람·대상의 ID와 이름, 대화방 ID, 신고 사유, 추가 설명, 시각. 신고 내용은 운영자(관리자)만 확인합니다.</li>
+</ul>
+<p>이 정보는 로그인, 친구 찾기, 메시지 전달, 음성·영상통화 연결, 신고 처리와 서비스 안전 유지를 위해서만 사용합니다. 운영자는 개인정보를 판매하지 않습니다.</p>
+</section>
+
+<section><h2>3. 연락처 (선택 권한, 기기 내 전용)</h2>
+<p>‘전화번호부에서 초대’ 기능을 이용자가 직접 열 때만 선택 권한인 연락처(READ_CONTACTS)를 요청합니다. 연락처의 이름과 전화번호는 초대할 친구를 기기 안에서 고르는 데만 쓰이며, 운영자 서버나 Firebase로 전송·저장되지 않고 연락처를 서버에 올려 친구를 찾는 기능도 없습니다. 문자를 보낼 때는 문자 전송 권한(SEND_SMS)을 쓰지 않고, 이용자의 기본 문자 앱에 받는 사람과 초대 문구를 채워 열 뿐이며 전송 여부는 이용자가 문자 앱에서 직접 정합니다.</p>
+<p>권한을 허용하지 않아도 권한 없이 시스템 연락처 선택기로 한 명씩 고르거나, 이메일·이름 검색과 내 프로필 QR 코드로 친구를 추가할 수 있습니다.</p>
+</section>
+
+<section><h2>4. 권한과 기기 기능</h2>
+<ul>
+<li><strong>마이크(RECORD_AUDIO):</strong> 음성·영상통화 때 목소리를 전달하기 위해 사용합니다.</li>
+<li><strong>카메라(CAMERA):</strong> 영상통화 때 영상을 전달하기 위해 사용합니다.</li>
+<li><strong>알림(POST_NOTIFICATIONS):</strong> 새 메시지·통화 안내를 위해 요청할 수 있습니다.</li>
+<li><strong>인터넷·네트워크 상태:</strong> 로그인, 메시지, 통화 연결에 필요합니다.</li>
+</ul>
+<p>각 권한은 해당 기능을 쓸 때 요청하며, 허용하지 않으면 그 기능만 쓸 수 없습니다. 앱은 위치, 문자 전송, 광고 ID(AD_ID) 권한을 사용하지 않습니다.</p>
+</section>
+
+<section><h2>5. 통화 연결과 기기 안 저장</h2>
+<p>음성·영상통화는 WebRTC로 두 기기를 연결하며, 연결을 돕기 위해 Cloudflare와 Google의 STUN 서버(필요 시 운영자가 설정한 TURN 중계 서버)를 사용합니다. 이 서버들은 연결 과정에서 IP 주소 등 네트워크 정보를 처리할 수 있습니다. 통화의 음성·영상은 상대방에게 전달될 뿐 운영자가 녹음하거나 저장하지 않습니다.</p>
+<p>테마 등 일부 설정, 오프라인 프리뷰 데이터, 앱에 포함된 스티커는 기기 안에 저장됩니다. ‘AES-256 로컬 암호화 백업’은 이용자가 정한 비밀번호로 백업 내용을 암호화해 기기 안에만 보관하며 외부 서버로 보내지 않습니다. 앱은 Android 자동 백업을 사용하지 않습니다(allowBackup=false).</p>
+</section>
+
+<section><h2>6. 광고</h2>
+<p>현재 버전(0.3.0)은 광고가 꺼져 있고(ADS_ENABLED=false), 광고 SDK(Google AdMob)와 광고 ID 권한이 포함되어 있지 않아 광고를 표시하거나 광고를 위한 정보를 수집하지 않습니다. 앞으로 광고를 켜게 되면 이 방침을 먼저 수정해 안내합니다.</p>
+</section>
+
+<section><h2>7. Google 서비스</h2>
+<p>Google 로그인(Credential Manager), Firebase Authentication, Cloud Firestore, Google Play 인앱 업데이트 과정에서 Google이 계정 정보, IP 주소, 기기·앱 기술 정보 등을 Google의 정책에 따라 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>과 <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 및 보안</a>을 참고하세요. 앱과 서버 사이의 통신은 HTTPS/TLS로 암호화됩니다.</p>
+</section>
+
+<section><h2>8. 보관과 계정·데이터 삭제</h2>
+<p>계정과 프로필은 이용자가 계정을 삭제할 때까지 보관합니다.</p>
+<ul>
+<li><strong>앱에서 삭제:</strong> 설정 → 내 계정 → ‘계정 삭제’를 누르면 서버의 내 프로필과 로그인 계정이 삭제되고 로그아웃됩니다. 로그인 후 시간이 오래 지나 로그인 계정 삭제가 보류되면 다시 로그인한 뒤 삭제를 하거나 아래 이메일로 요청해 주세요.</li>
+<li><strong>앱 없이 요청:</strong> <a href="https://yu815kr-del.github.io/wafflelabs/privacy/poblio/delete/">계정 삭제 안내 페이지</a>의 방법으로 yu815kr@gmail.com 에 삭제를 요청할 수 있습니다.</li>
+</ul>
+<p>계정을 삭제하면 내 프로필과 로그인 계정이 지워집니다. 내가 보낸 메시지와 참여한 대화방, 통화 기록·연결 정보, 다른 이용자의 친구 목록에 남은 내 정보, 내 친구 목록, 이미 접수된 신고는 상대방의 대화 기록과 안전 조치를 위해 바로 지워지지 않고 남을 수 있습니다. 이 정보의 삭제를 원하면 이메일로 요청해 주세요. 기기에만 저장된 정보는 앱을 삭제하면 함께 지워집니다.</p>
+</section>
+
+<section><h2>9. 이용 연령</h2>
+<p>앱은 어린이를 주 대상으로 하지 않습니다. 대상 연령은 Google Play 스토어의 대상 연령 표시를 따릅니다.</p>
+</section>
+
+<section><h2>10. 문의와 방침 변경</h2>
+<p>개인정보와 계정 삭제에 관한 문의: <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>. 이용자가 직접 이메일을 보낸 경우에만 그 내용과 보낸 주소를 받으며, 문의 응대 목적으로만 사용합니다. 방침이 바뀌면 이 페이지에 수정일을 적어 알립니다.</p>
+</section>
+</main></body>
+</html>
