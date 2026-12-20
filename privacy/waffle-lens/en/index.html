@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy | Waffle Lens</title>
+<style>body{margin:0;background:#fff;color:#1d1b29;font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}h1{font-size:1.6em;margin:.4em 0}h2{font-size:1.12em;margin:1.6em 0 .4em}ul{padding-left:1.2em}li{margin:.3em 0}a{color:#3D4FB8;word-break:break-all}.meta{color:#555;font-size:.92em}nav{text-align:right;font-size:.95em}</style>
+</head>
+<body><main>
+<nav><a href="../" hreflang="ko">한국어</a></nav>
+<h1>Privacy Policy</h1>
+<div class="meta">
+<div>App: Waffle Lens (와플 렌즈) · Package: com.wafflelabs.wafflelens</div>
+<div>Operator: Waffle Labs (individual developer Wonjae Yu)</div>
+<div>Effective: 2026-12-20 · Last updated: 2026-12-20 (based on app version 9.5)</div>
+<div>Published at: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/waffle-lens/en/">https://yu815kr-del.github.io/wafflelabs/privacy/waffle-lens/en/</a></div>
+</div>
+<p>Waffle Labs (“we”) explains below how information is handled in Waffle Lens (the “App”), a companion app for AI smart glasses published on Google Play. We do not operate our own server that receives users’ information, and we do not sell user information or use it for advertising.</p>
+
+<section><h2>1. Accounts and sign-in</h2>
+<p>The App does not require an account or sign-in. To use AI features, you enter API keys that you obtained yourself from AI services (Google Gemini, Groq, OpenRouter) in Settings. API keys, live-stream keys, and YouTube and ElevenLabs API keys are encrypted with the Android Keystore and stored only on your device.</p>
+</section>
+
+<section><h2>2. Permissions the App requests and why</h2>
+<ul>
+<li><strong>Bluetooth (nearby devices connect/scan):</strong> to find and connect to AI smart glasses and exchange button, status and photo data. Bluetooth scanning is not used to determine location.</li>
+<li><strong>Wi-Fi, nearby Wi-Fi devices and network state:</strong> to join the Wi-Fi network created by the glasses, import photos and videos stored on the glasses, and receive the glasses camera’s live video. The nearby Wi-Fi devices permission is not used to determine location.</li>
+<li><strong>Camera:</strong> to take photos and videos in phone camera mode, ask the AI about what is in a photo, and recognize nearby objects in accessibility assistance.</li>
+<li><strong>Microphone (record audio):</strong> for voice commands and AI questions, live interpretation, meeting recording, and audio in video calls and live streaming.</li>
+<li><strong>Location (precise and approximate):</strong> only for features you request, such as navigation, finding nearby places, weather in the morning briefing, and recording where a photo was taken. The App does not continuously track location in the background.</li>
+<li><strong>Calendar (read):</strong> if you allow it, to read today’s events for the spoken briefing and schedule checks. Events are processed on the device and are not sent outside it.</li>
+<li><strong>Notifications:</strong> to show glasses connection status, import progress, and an indicator while the camera or microphone is in use.</li>
+<li><strong>Notification access (optional):</strong> only if you turn it on in the App and grant Android “notification access” yourself, the App reads aloud notifications from apps you allow (such as KakaoTalk or text messages). Notification content is processed only on the device. It is off by default.</li>
+<li><strong>Foreground services:</strong> to keep the Bluetooth connection to the glasses while the App is not on screen (connected device), and to continue voice questions and interpretation that use the phone camera and microphone. A notification is shown while they run.</li>
+</ul>
+<p>The store version of the App has no phone, call log or contacts permissions.</p>
+</section>
+
+<section><h2>3. Information stored on your device</h2>
+<p>Photos and videos taken with the glasses or phone, meeting recordings, conversation and translation history, memos, settings and encrypted API keys are stored on your device. Depending on your settings, photos are saved in the App’s Records tab and in the “Glass2050” album (Pictures/Glass2050) in your phone gallery. This information is removed when you uninstall the App, and files saved to the gallery can be deleted by you in the gallery.</p>
+</section>
+
+<section><h2>4. Information sent to external services</h2>
+<p>The following features communicate with external services only when you use them.</p>
+<ul>
+<li><strong>AI assistant, photo questions, translation, live conversation and live interpretation:</strong> using the API key you entered, your question (voice or text), a photo of the moment when needed, and the speech or text to translate are sent to Google Gemini (generativelanguage.googleapis.com), Groq (api.groq.com) or OpenRouter (openrouter.ai) to get an answer. Which service receives them depends on the keys you set and the automatic fallback order. Each service handles information under its own privacy policy.</li>
+<li><strong>Speech recognition:</strong> speech-to-text uses the Android speech recognition service (usually Google speech recognition), so audio may be sent to that service. If you have an AI key, Groq speech transcription may also be used.</li>
+<li><strong>On-device translation:</strong> regular translation is processed on the device with Google ML Kit Translation, which downloads translation models from Google on first use.</li>
+<li><strong>Location-based features:</strong> your current coordinates may be sent for navigation routes and maps (OpenStreetMap tile and routing services), nearby place search (OpenStreetMap Overpass, or Korean public data services if you add their keys), and weather (Open-Meteo).</li>
+<li><strong>Spoken answers (optional):</strong> if you choose an ElevenLabs voice and add a key, the text to be read is sent to ElevenLabs (api.elevenlabs.io).</li>
+<li><strong>First-person video calls:</strong> calls connect directly (peer-to-peer) with WebRTC and no account. Signaling data used to set up the connection passes through the free relay service ntfy.sh, and Google STUN servers and an Open Relay STUN server are used to find each device’s network address. Call video and audio go directly to the other person.</li>
+<li><strong>Live streaming (optional):</strong> when you start a broadcast, video and audio from the glasses or phone camera are sent to the streaming address you entered (for example YouTube Live). If you turn on chat reading and add a YouTube API key, public chat messages are retrieved from the YouTube Data API.</li>
+<li><strong>Google Drive auto backup (optional, off by default):</strong> if you turn it on and authorize it with your own Google account, photos are uploaded to your own Google Drive. The permission is drive.file, which only accesses files created by the App.</li>
+<li><strong>App updates:</strong> the App uses Google Play in-app updates.</li>
+</ul>
+<p>We do not view or store information received by these external services.</p>
+</section>
+
+<section><h2>5. Ads and advertising ID</h2>
+<p>The App has no ads and includes no advertising SDK. It does not use the advertising ID (AD_ID).</p>
+</section>
+
+<section><h2>6. Retention and deletion</h2>
+<p>Information stored on your device is deleted when you delete it in the App or uninstall the App. Information sent to external services follows those services’ retention policies. Files backed up to Google Drive can be deleted by you in your own Drive.</p>
+</section>
+
+<section><h2>7. Age</h2>
+<p>The App is not directed to children. The target age follows the target audience shown on Google Play.</p>
+</section>
+
+<section><h2>8. Contact and changes</h2>
+<p>Privacy questions: <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>. We receive your address and message only if you choose to email us, and use them only to reply. If this policy changes, we will update the date on this page.</p>
+</section>
+</main></body>
+</html>
