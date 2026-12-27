@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy | SafeWalk</title>
+<style>body{margin:0;background:#fff;color:#1d1b29;font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}h1{font-size:1.6em;margin:.4em 0}h2{font-size:1.12em;margin:1.6em 0 .4em}ul{padding-left:1.2em}li{margin:.3em 0}a{color:#3D4FB8;word-break:break-all}.meta{color:#555;font-size:.92em}nav{text-align:right;font-size:.95em}</style>
+</head>
+<body><main>
+<nav><a href="../" hreflang="ko">한국어</a></nav>
+<h1>Privacy Policy</h1>
+<div class="meta">
+<div>App: SafeWalk (안심동행) · Package: com.wafflelabs.safewalk</div>
+<div>Operator: WaffleLabs (와플랩스, individual developer Wonjae Yu)</div>
+<div>Effective: 2026-12-28 · Last updated: 2026-12-28 (based on app version 1.0.0)</div>
+<div>Published at: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/safewalk/en/">https://yu815kr-del.github.io/wafflelabs/privacy/safewalk/en/</a></div>
+</div>
+<p>WaffleLabs (the “operator”) explains below how information is handled in SafeWalk (안심동행) (the “App”), a location care app for parents and seniors published on Google Play. The operator does not sell user information.</p>
+
+<section><h2>1. Accounts and sign-in</h2>
+<p>The App does not require sign-up or sign-in with an email address or phone number. A guardian and a senior link their family with a 6-digit pairing code or a QR code, and the link is operated on the basis of an anonymous ID. Personal email addresses are not shown to other users. The cloud sync feature included in the App is built to use only an anonymous authentication ID, without account details.</p>
+</section>
+
+<section><h2>2. Permissions the App requests and why</h2>
+<ul>
+<li><strong>Location (precise and approximate):</strong> used to show the senior’s current location, check whether the senior has left a safe zone, record the daily movement route, and guide the way home.</li>
+<li><strong>Background location (ACCESS_BACKGROUND_LOCATION):</strong> this is a core feature for the safety care of parents and seniors. It is used even when the App is not on screen or the phone is in a pocket, to check whether the senior has left a safe zone set by the guardian, send a zone-exit alert to the guardian, and share the day’s movement route with the paired guardian. Senior mode onboarding explains this purpose first and asks for consent. An ongoing notification is always shown while location sharing is active.</li>
+<li><strong>Foreground service (location):</strong> used to keep checking location in the background; a notification is shown while it runs.</li>
+<li><strong>Notifications:</strong> used to show location sharing status, safe zone exits, and emergency help requests.</li>
+<li><strong>Boot completed, battery optimization exemption request, wake lock:</strong> used to resume location sharing after the phone restarts and to guide the user to settings so that battery saving does not stop location checks.</li>
+<li><strong>Internet and network state:</strong> used to display maps and ads and to check for app updates.</li>
+</ul>
+<p>The App does not request SMS sending (SEND_SMS), phone call, contacts, camera, or microphone permissions. Emergency texts are not sent by the App itself; the App opens the external messaging app (ACTION_SENDTO) with a location link pre-filled, and the user sends the message. Calling the guardian likewise opens the dialer screen of the phone app.</p>
+</section>
+
+<section><h2>3. Pausing location sharing</h2>
+<p>In senior mode, tapping the pause button at the top of the screen once pauses location sharing (one-tap pause). Tapping it again resumes sharing. The paused state is shown on screen.</p>
+</section>
+
+<section><h2>4. Information stored on the device</h2>
+<p>Location history (coordinates, accuracy, battery status, time), safe zones, alert history, family link information (family ID and pairing code), the guardian’s phone number, the home location, and settings such as role and language are stored on the user’s device. The guardian’s phone number is entered by the user and used only for emergency texts and calls. The location history database is excluded from Android backup.</p>
+</section>
+
+<section><h2>5. Information sent to external services</h2>
+<ul>
+<li><strong>Maps (OpenFreeMap / MapLibre):</strong> when a map is displayed, map style and tile requests are sent to OpenFreeMap (tiles.openfreemap.org). The provider may receive the IP address and the map area shown on screen.</li>
+<li><strong>Cloud sync (Google Firebase, conditional):</strong> the App includes the Firebase Anonymous Authentication, Cloud Firestore, and Cloud Messaging libraries, but app version 1.0.0 does not include a Firebase project configuration, so cloud sync does not run and location information stays on the device. If cloud sync is enabled in a later version, location coordinates, accuracy, battery status, time, place label, safe zones, alerts, and the location sharing pause state will be stored in the family space linked by anonymous ID and visible only to the paired guardian.</li>
+<li><strong>App updates:</strong> the App uses Google Play in-app updates.</li>
+<li><strong>In-app purchase:</strong> the Lifetime Pass in guardian mode (removes ads and extends history) is processed through Google Play Billing. Google Play handles payment information, and the operator does not receive card details.</li>
+</ul>
+</section>
+
+<section><h2>6. Ads and advertising ID</h2>
+<p>Senior mode shows no ads at all (0% ads). In guardian mode, Google AdMob banner ads may be shown on screens other than emergency and core screens. Purchasing the Lifetime Pass removes guardian mode ads. To show ads, Google AdMob and the User Messaging Platform (UMP, ad consent) may process the advertising ID (AD_ID), device and app information, IP address, and ad interactions. Ad consent choices can be changed in device settings and Google ad settings.</p>
+</section>
+
+<section><h2>7. Disconnecting and deleting data</h2>
+<ul>
+<li><strong>Disconnect family:</strong> in the settings of senior mode or guardian mode, tap “Disconnect family” and tap again to confirm. Location sharing stops, and the family ID and pairing code stored on the device are cleared.</li>
+<li><strong>Delete device data:</strong> uninstalling the App deletes the location history, safe zones, and settings stored on the device.</li>
+<li><strong>Deletion requests:</strong> to ask the operator to delete data, contact the email address below. Because the App runs on anonymous IDs, the operator may not be able to identify a user from an email alone, so please include the app name and the role you use (senior or guardian).</li>
+</ul>
+</section>
+
+<section><h2>8. Age</h2>
+<p>The App is not directed to children. The target age follows the target audience shown on Google Play.</p>
+</section>
+
+<section><h2>9. Contact and changes</h2>
+<p>Privacy questions: <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>. We receive your address and message only if you choose to email us, and use them only to reply. If this policy changes, we will update the date on this page.</p>
+</section>
+</main></body>
+</html>
