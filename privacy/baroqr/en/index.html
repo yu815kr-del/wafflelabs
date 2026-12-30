@@ -13,7 +13,7 @@
 <div class="meta">
 <div>App: BaroScan QR (바로찍 QR) · Package: com.wafflelabs.baroqr</div>
 <div>Operator: WaffleLabs (와플랩스)</div>
-<div>Effective: 2026-12-31 · Last updated: 2026-12-31 (based on app version 1.0.1)</div>
+<div>Effective: 2026-12-31 · Last updated: 2026-12-31 (based on app version 1.0.2)</div>
 <div>Published at: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/baroqr/en/">https://yu815kr-del.github.io/wafflelabs/privacy/baroqr/en/</a></div>
 </div>
 <p>WaffleLabs (the “operator”) explains below how information is handled in BaroScan QR (바로찍 QR) (the “App”), a QR code and barcode scanner and QR code creator. The App does not require registration or sign-in, and the operator does not run its own server that receives user information.</p>
@@ -32,7 +32,7 @@
 <li><strong>Scan history:</strong> The App stores scanned content, code format and type, scan time, and favorite status in its local storage on the device. If you scan a code containing Wi-Fi or contact information, that content is also saved in the history. Up to 500 recent entries are kept.</li>
 <li><strong>Settings:</strong> Vibration, sound, continuous scanning, theme, tutorial completion, and ad-removal purchase status are stored on the device.</li>
 <li><strong>Temporary sharing files:</strong> When you share a QR image or a CSV file, the file is created in the App's cache.</li>
-<li><strong>Android backup:</strong> The current version allows Android automatic backup. If backup is enabled on your device, scan history, settings, and other App data may be backed up to your Google account and restored on a new device or when the App is reinstalled.</li>
+<li><strong>Android backup and device transfer:</strong> Starting with version 1.0.2, the App disables Android automatic backup (allowBackup=false). App data, including scan history and settings, is also configured to be excluded from Android cloud backup and Android device-to-device transfer. If you uninstall the App or change devices, data inside the App cannot be restored from an Android backup, so export any scan history you need to a CSV file beforehand.</li>
 </ul>
 </section>
 
@@ -47,7 +47,8 @@
 
 <section><h2>4. Ads, scanning diagnostics, purchases, and updates</h2>
 <ul>
-<li><strong>Google AdMob:</strong> The App displays Google AdMob banner ads on the history and create screens. The advertising SDK is initialized when the App starts. To serve and measure ads, perform analytics, and prevent fraud, Google AdMob may collect, send to Google, and share the advertising ID, app set ID, approximate location based on IP address, app interactions such as app launches, taps, and ad impressions, and diagnostic information. Purchasing ad removal hides the banner ads. You can reset or delete the advertising ID in the advertising settings of your Android device. Learn more: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">AdMob data disclosure</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a></li>
+<li><strong>Google UMP consent:</strong> When the App starts, Google's User Messaging Platform (UMP) checks your ad consent status and shows a consent form where required, such as in the European Economic Area (EEA). UMP communicates with Google to determine your region and manage consent, and Google may process information such as your IP address. Where UMP provides ad privacy options, you can change your ad consent choices under Settings → “Privacy options”.</li>
+<li><strong>Google AdMob:</strong> The App displays Google AdMob banner ads on the history and create screens. The App's code initializes the advertising SDK and displays banners only after the UMP consent check finishes and only if UMP indicates that ads can be requested. To serve and measure ads, perform analytics, and prevent fraud, Google AdMob may collect, send to Google, and share the advertising ID, app set ID, approximate location based on IP address, app interactions such as app launches, taps, and ad impressions, and diagnostic information. Purchasing ad removal hides the banner ads. You can reset or delete the advertising ID in the advertising settings of your Android device. Learn more: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">AdMob data disclosure</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a></li>
 <li><strong>Google ML Kit:</strong> Barcodes are recognized on the device using a Google ML Kit model included in the App. For diagnostics and usage analytics, ML Kit may send Google device and app information, per-installation identifiers, performance metrics, input and output sizes, and error codes. Learn more: <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit data disclosure</a></li>
 <li><strong>Google Play Billing:</strong> The one-time ad-removal purchase and restoration of purchases are handled through Google Play Billing. Payment information is processed by Google Play; the operator does not receive payment details such as card numbers. The App checks purchase status and stores it on the device.</li>
 <li><strong>App updates:</strong> When the App starts, it uses Google Play In-App Updates to check for a new version.</li>
@@ -60,13 +61,13 @@
 <li>You can delete individual entries or clear all entries on the history screen.</li>
 <li>Uninstalling the App or clearing its storage in Android settings deletes the App's history, settings, and cache stored on the device.</li>
 <li>Content you shared, CSV files you exported, PNG images saved to your gallery, and information passed to other apps may remain after the corresponding scan history is deleted. Delete these separately in the relevant app or on your device.</li>
-<li>Information included in Android backups and information processed by Google are retained according to Google's policies. You can manage backups through your device's Google backup settings and your Google account.</li>
+<li>Android backups created by earlier versions may still exist. Any such earlier backups and information processed by Google are retained according to Google's policies. You can manage them through your device's Google backup settings and your Google account.</li>
 <li>To request deletion of an email inquiry, contact <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>.</li>
 </ul>
 </section>
 
 <section><h2>6. Contact and changes</h2>
-<p>Privacy questions: WaffleLabs (와플랩스), <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>. The feedback feature opens your email app with the App name and version, Android version, and device manufacturer and model prefilled. This information is sent only if you send the email yourself. It is used together with your email address to review and reply to your inquiry. If this policy changes, we will update the date on this page.</p>
+<p>Privacy questions: WaffleLabs (와플랩스), <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>. The feedback feature opens your email app with the App name and version, Android version, and device manufacturer and model prefilled. This information is sent only if you send the email yourself. It is used together with your email address to review and reply to your inquiry. You can open this web page from Settings → “Privacy Policy” in the App. If this policy changes, we will update the date on this page.</p>
 </section>
 </main></body>
 </html>
