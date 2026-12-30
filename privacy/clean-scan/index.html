@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>개인정보처리방침 | 깔끔 스캔</title>
+<style>body{margin:0;background:#fff;color:#1d1b29;font:16px/1.7 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}h1{font-size:1.6em;margin:.4em 0}h2{font-size:1.12em;margin:1.6em 0 .4em}ul{padding-left:1.2em}li{margin:.3em 0}a{color:#3D4FB8;word-break:break-all}.meta{color:#555;font-size:.92em}nav{text-align:right;font-size:.95em}</style>
+</head>
+<body><main>
+<nav><a href="en/" hreflang="en">English</a></nav>
+<h1>개인정보처리방침</h1>
+<div class="meta">
+<div>앱: 깔끔 스캔 (CleanScan) · 패키지: com.wafflelabs.cleanscan</div>
+<div>운영자: 와플랩스 (WaffleLabs)</div>
+<div>시행일: 2026-12-31 · 최종 수정: 2026-12-31 (앱 1.0.2 기준)</div>
+<div>게시 주소: <a href="https://yu815kr-del.github.io/wafflelabs/privacy/clean-scan/">https://yu815kr-del.github.io/wafflelabs/privacy/clean-scan/</a></div>
+</div>
+<p>와플랩스(이하 “운영자”)는 문서 스캔 및 글자 인식 앱 「깔끔 스캔 (CleanScan)」(이하 “앱”)에서 처리되는 정보를 아래와 같이 안내합니다. 앱은 회원가입이나 로그인을 요구하지 않으며, 운영자는 이용자 정보를 받는 자체 서버를 운영하지 않습니다.</p>
+
+<section><h2>1. 카메라, 사진 가져오기와 글자 인식</h2>
+<ul>
+<li><strong>카메라:</strong> 문서 촬영과 실시간 문서 가장자리 감지에 카메라 권한을 사용합니다. 촬영한 사진은 앱의 기기 내 문서함에 저장됩니다. 카메라는 선택 기능이며, 카메라 권한 없이도 사진 가져오기를 이용할 수 있습니다.</li>
+<li><strong>사진 가져오기:</strong> Android 사진 선택 화면에서 이용자가 선택한 이미지(한 번에 최대 20개)만 읽어 앱의 기기 내 저장소에 복사합니다. 불러온 사진의 방향 정보는 이미지를 올바른 방향으로 표시하는 데 사용합니다. 앱은 저장소나 사진·동영상 전체에 대한 접근 권한을 요청하지 않습니다.</li>
+<li><strong>문서 편집과 글자 인식(OCR):</strong> 문서 자르기, 보정, 회전과 한글·라틴 문자 인식은 기기 안에서 처리됩니다. 글자 인식은 인터넷 연결 없이 작동하는 Google ML Kit 모델을 사용합니다. 인식된 글자는 해당 문서와 함께 기기에 저장됩니다.</li>
+<li><strong>기타 권한:</strong> 광고, 결제, 업데이트 확인과 SDK의 백그라운드 작업을 위해 통합된 SDK가 인터넷, 네트워크 상태, Google Play 결제, 광고 ID, Android 광고 서비스(광고 ID·광고 성과 측정·관심 주제), 절전 모드 방지, 포그라운드 서비스 권한을 추가합니다. 앱 내부 브로드캐스트 보호를 위한 앱 전용 권한도 사용됩니다. 앱은 위치, 연락처, 마이크 권한을 요청하지 않습니다.</li>
+</ul>
+<p>촬영한 사진, 가져온 이미지, 문서와 인식된 글자는 운영자나 다른 서버로 자동 전송되지 않습니다. 이용자가 직접 저장·공유하거나 복사할 때의 처리는 아래 3항에 따릅니다.</p>
+</section>
+
+<section><h2>2. 기기 안에 저장되는 정보와 백업</h2>
+<ul>
+<li><strong>문서:</strong> 원본 이미지와 보정한 이미지, 문서 제목, 분류 폴더, 생성·수정 시각, 편집 정보, 인식된 글자, 마지막으로 만든 PDF의 경로를 앱의 기기 내 저장소에 저장합니다. 문서에 개인정보가 포함되어 있다면 그 내용도 문서 이미지의 일부로 저장됩니다.</li>
+<li><strong>설정:</strong> 화면 테마, 문서함 보기 방식, 기본 필터, PDF 용지 크기·품질·여백, 자동 촬영 여부, 사용법 안내 완료 여부, 광고 제거 구매 상태, 내보내기 완료 횟수, 업데이트를 거부한 시각을 기기에 저장합니다.</li>
+<li><strong>내보낸 파일과 임시 파일:</strong> 촬영 중 임시 사진과 공유·저장용 PDF는 앱의 캐시에 생성됩니다. 인식된 글자를 텍스트 파일(TXT)로 저장하면 앱의 내부 저장소에 파일이 생성됩니다.</li>
+<li><strong>Android 백업과 기기 간 전송:</strong> 앱은 Android 자동 백업을 사용하지 않습니다(allowBackup=false). 앱 내부 데이터는 Android 클라우드 백업과 Android의 기기 간 데이터 전송에서도 제외되도록 설정되어 있습니다. 따라서 앱을 삭제하거나 기기를 바꾸면 앱 내부 문서를 Android 백업으로 복원할 수 없습니다. 필요한 문서는 미리 PDF 등으로 내보내 보관해 주세요.</li>
+</ul>
+</section>
+
+<section><h2>3. 이용자가 직접 저장·공유하거나 다른 앱으로 여는 정보</h2>
+<ul>
+<li>PDF 저장, JPG 이미지 저장, PDF·글자 공유, 글자 복사, 텍스트 파일 저장은 이용자가 요청한 경우에만 실행됩니다.</li>
+<li>Android 10 이상에서 PDF 저장을 선택하면 Download/CleanScan 폴더에, JPG 저장을 선택하면 Pictures/CleanScan 폴더에 파일이 저장됩니다. Android 8~9에서는 앱 전용 외부 저장소에 저장됩니다.</li>
+<li>공유한 PDF나 글자는 이용자가 선택한 앱으로 전달되며, 해당 앱의 개인정보처리방침이 적용됩니다. 복사한 글자는 기기의 클립보드에 저장됩니다.</li>
+<li>친구에게 추천하기를 사용하면 앱 소개와 Google Play 링크를 공유하거나 해당 링크의 QR 코드를 이용할 수 있습니다. 스토어, 다른 앱 소개 또는 개인정보처리방침 링크를 누르면 Google Play나 웹 브라우저가 열립니다.</li>
+</ul>
+</section>
+
+<section><h2>4. 광고, 광고 동의, 인식 진단 정보, 결제와 업데이트</h2>
+<ul>
+<li><strong>Google UMP 동의:</strong> 앱을 시작하면 Google 이용자 메시지 플랫폼(UMP)이 광고 동의 상태를 확인하고, 유럽경제지역(EEA) 등 동의가 필요한 지역에서는 동의 화면을 표시합니다. 이 과정에서 UMP는 지역 확인과 동의 관리 등을 위해 Google과 통신하며 IP 주소 등의 정보를 Google이 처리할 수 있습니다. 앱 코드는 UMP가 광고를 요청할 수 있다고 판단한 경우에만 AdMob을 초기화하고 광고를 요청합니다. UMP가 개인정보 설정을 요구하는 경우 설정의 ‘광고 개인정보 설정’에서 동의 선택을 바꿀 수 있습니다.</li>
+<li><strong>Google AdMob:</strong> 문서함 화면에 Google AdMob 배너 광고를 표시하며, PDF 저장 후 가끔(완료된 저장 3회마다, 광고가 준비된 경우) 전면 광고를 표시합니다. 촬영·자르기·필터 편집·쪽 관리·글자 인식 중에는 광고를 표시하지 않습니다. 광고 제공·측정, 분석, 부정행위 방지를 위해 Google AdMob은 광고 ID, 앱 세트 ID, IP 주소에 기반한 대략적인 위치, 앱 실행·탭·광고 노출 등 앱 상호작용, 진단 정보를 수집하여 Google에 전송하고 공유할 수 있습니다. 앱은 문서 내용이나 인식된 글자를 광고 요청에 추가하지 않습니다. 광고 ID는 Android 기기의 광고 관련 설정에서 재설정하거나 삭제할 수 있습니다. 자세한 내용: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">AdMob 데이터 공개 안내</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">파트너 사이트와 앱에서의 Google 데이터 사용</a></li>
+<li><strong>Google ML Kit:</strong> 글자 인식은 앱에 포함된 Google ML Kit 모델로 기기 안에서 수행되며, 입력 이미지와 인식된 글자는 기기에서 처리됩니다. 이와 별도로 ML Kit은 진단과 사용 분석을 위해 기기·앱 정보, 설치별 식별자, 성능 지표, API 설정, 입력·출력 크기, 기능 이벤트, 오류 코드 등을 Google에 전송할 수 있습니다. 자세한 내용: <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit 데이터 공개 안내</a></li>
+<li><strong>Google Play 결제:</strong> 광고 제거 상품(cleanscan_remove_ads)은 구독이 아닌 일회성 구매이며 Google Play 결제로 처리됩니다. 구매하면 배너 광고와 전면 광고가 표시되지 않습니다. 결제 정보는 Google Play가 처리하며 운영자는 카드번호 등 결제 정보를 받지 않습니다. 앱은 Google Play에 연결해 상품 정보와 구매 내역을 조회하고, 구매를 확인한 뒤 구매 여부만 기기에 저장합니다.</li>
+<li><strong>앱 업데이트:</strong> 앱을 시작할 때 Google Play 인앱 업데이트로 새 버전이 있는지 자동으로 확인합니다. 이용자가 업데이트를 거부하면 24시간 동안 자동 확인을 하지 않습니다. 이용자는 설정에서 직접 업데이트를 확인할 수도 있습니다. 업데이트 확인과 설치는 Google Play를 통해 이루어집니다.</li>
+</ul>
+<p>Google이 처리하는 정보는 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>을 따릅니다.</p>
+</section>
+
+<section><h2>5. 보관과 삭제</h2>
+<ul>
+<li>앱에서 문서를 삭제하면 문서함의 해당 문서 정보와 저장된 페이지 이미지가 삭제됩니다.</li>
+<li>앱을 삭제하거나 Android 설정에서 앱의 저장소 데이터를 지우면 기기에 저장된 앱의 문서, 설정, 내부 파일과 캐시가 삭제됩니다.</li>
+<li>앱에서 문서를 삭제해도 캐시에 만들어진 PDF, 별도로 저장한 텍스트 파일, Download나 Pictures 폴더에 내보낸 파일, 이미 공유하거나 복사한 내용은 별도로 남을 수 있습니다. 앱 캐시는 Android 설정에서 지울 수 있으며, 외부로 내보내거나 공유한 파일은 해당 앱이나 기기에서 직접 삭제해 주세요.</li>
+<li>Google이 처리한 정보는 Google의 정책에 따라 보관되며 Google 계정을 통해 관리할 수 있습니다.</li>
+<li>이메일로 보낸 문의 내용의 삭제를 원하시면 <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>으로 요청해 주세요.</li>
+</ul>
+</section>
+
+<section><h2>6. 문의와 변경</h2>
+<p>개인정보 관련 문의: 와플랩스 (WaffleLabs), <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>. 앱의 피드백 기능을 누르면 이용자의 이메일 앱이 열리며, 앱 이름, 피드백 유형, 앱 버전, Android 버전이 메일에 미리 입력됩니다. 이 내용은 이용자가 메일 앱에서 직접 보낼 때만 전달되며, 보내는 사람의 이메일 주소와 함께 문의 확인과 답변에 사용됩니다. 이 방침이 바뀌면 이 페이지의 날짜를 고쳐 알립니다.</p>
+</section>
+</main></body>
+</html>
