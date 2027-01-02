@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "songId": "V1181",
+      "badge": "요즘 화제곡",
+      "song": {
+        "id": "V1181",
+        "title": "꿈꾸던 어른이 되었나요?",
+        "artist": "머무르",
+        "titleLatin": "The Adult I Dreamed Of",
+        "artistLatin": "MEOMURU",
+        "latinSource": "official/official",
+        "year": 2026,
+        "genre": "ballad",
+        "vocal": "female",
+        "keyGender": "female",
+        "group": false,
+        "duet": false,
+        "lowest": null,
+        "highest": null,
+        "status": "listed"
+      }
+    }
+  ]
+}
