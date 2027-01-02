@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>말끔 누끼 개인정보처리방침 · Malkkeum Cutout Privacy Policy</title>
+  <style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}h1,h2{line-height:1.3}.meta{color:#666;font-size:.9rem;margin:.2rem 0}hr{margin:3rem 0}a{overflow-wrap:anywhere}</style>
+</head>
+<body>
+  <nav><a href="#ko">한국어</a> · <a href="#en">English</a> · <a href="/wafflelabs/">WaffleLabs</a></nav>
+  <section id="ko" lang="ko">
+    <h1>말끔 누끼 개인정보처리방침</h1>
+    <p>앱: 말끔 누끼 (Malkkeum Cutout) · 패키지: com.wafflelabs.cutout<br />운영자: 와플랩스 (WaffleLabs)<br />문의: yu815kr@gmail.com<br />시행일: 2027-01-02 (앱 1.0.10 기준)</p>
+    <p>와플랩스는 「말끔 누끼」에서 처리되는 정보를 아래와 같이 안내합니다. 앱은 회원가입이나 로그인을 요구하지 않으며, 운영자는 이용자 정보를 받는 자체 서버를 운영하지 않습니다.</p>
+    <h2>1. 사진 처리</h2>
+    <p>이용자가 시스템 사진 선택기로 고른 사진, 또는 다른 앱에서 공유로 보낸 사진만 앱이 읽습니다. 앱은 갤러리 전체를 읽지 않으며 사진 읽기 권한을 요청하지 않습니다. 배경 분리는 기기 안에서 이루어지며, 앱은 이용자의 사진을 운영자 서버나 외부 배경 제거 서비스로 보내지 않습니다.</p>
+    <p>편집 중인 사진과 마스크는 앱 내부 캐시에 임시 저장될 수 있습니다. 편집을 마치기 전에 앱이 종료되면 나중에 이어서 편집할 수 있도록 임시 저장본이 남으며, 결과를 저장하거나 편집을 종료하거나 홈에서 임시 저장본을 삭제하면 지워집니다. 저장하면 결과가 기기의 갤러리(Pictures/MalkkeumCutout)에 저장됩니다. Android 8~9에서는 처음 저장할 때 저장소 쓰기 권한을 요청하고, Android 10 이상에서는 MediaStore로 저장합니다. 공유는 이용자가 공유 버튼을 눌렀을 때만 Android 공유 시트로 전달됩니다.</p>
+    <h2>2. 배경 분리 모델</h2>
+    <p>배경 분리에는 Google ML Kit Subject Segmentation을 사용합니다. 모델은 Google Play 서비스를 통해 기기에 제공됩니다. Google의 ML Kit 안내에 따르면 ML Kit SDK는 진단과 사용 분석을 위해 기기·앱 정보와 성능 지표 등을 Google에 보낼 수 있습니다. 이용자가 고른 사진 자체는 앱이 서버로 업로드하지 않습니다.</p>
+    <p>ML Kit Subject Segmentation을 사용할 수 없거나 자동으로 대상을 찾지 못한 경우, 앱에 포함된 MediaPipe Interactive Segmenter 모델을 이용해 이용자가 누른 대상을 기기 안에서 대신 분리합니다. 이 과정에서 사진, 누른 위치, 분리 결과는 외부로 전송되지 않습니다. 다만 MediaPipe Tasks SDK는 성능 측정, 사용량 확인, 오류 해결, 유지보수를 위해 API의 성능 및 사용 지표를 Google에 보냅니다. 자세한 내용: <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks Privacy Notice</a></p>
+    <h2>3. 기기에 저장되는 설정</h2>
+    <p>튜토리얼 완료 여부, 테마, 저장 형식, 브러시 설정, 최근 색, 광고 제거 여부, 저장 횟수는 앱 저장소에만 저장됩니다. 앱은 Android 자동 백업을 사용하지 않습니다.</p>
+    <p>업데이트를 미룬 시각(update_postponed_at)과 결과 화면의 첫 도구 안내를 확인했는지 여부(editor_coach_seen)도 앱 저장소에만 저장합니다. 업데이트를 미룬 시각은 24시간 동안 업데이트 안내를 다시 표시하지 않기 위해 사용합니다.</p>
+    <h2>4. 광고, 동의, 결제</h2>
+    <p>앱은 Google AdMob 광고를 사용합니다. 광고를 요청하기 전에 Google UMP로 필요한 지역의 동의를 확인합니다. Google Mobile Ads SDK는 광고 제공, 측정, 분석, 부정 행위 방지를 위해 IP 주소, Android 광고 ID와 앱 세트 ID 등 기기 또는 기타 식별자, 앱 상호작용, 비정상 종료 및 성능 진단 정보를 수집하여 Google과 공유할 수 있습니다. 앱은 기기의 위치 권한을 요청하지 않지만, Google은 IP 주소를 바탕으로 대략적인 위치를 추정할 수 있습니다. UMP 처리 과정에서도 IP 주소와 동의 선택 정보가 Google에 전달될 수 있으며, 광고 동의 옵션이 필요한 지역에서는 설정의 &#39;광고 개인정보 설정&#39;에서 동의를 변경할 수 있습니다. Android 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요. 광고 제거는 Google Play 결제의 일회성 상품(cutout_remove_ads)이며, 결제 정보는 Google Play가 처리합니다. 운영자는 카드 정보를 받지 않습니다.</p>
+    <h2>5. 피드백, 추천, 업데이트</h2>
+    <p>피드백을 선택하면 앱이 <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a>으로 보낼 메일을 메일 앱에서 열어 주며, 이용자가 직접 보낼 때만 전달됩니다. 메일에는 앱 이름, 피드백 유형, 앱 버전, Android 버전, 기기 제조사와 모델명이 포함됩니다. 친구에게 추천하기는 스토어 링크와 QR 코드를 보여 주며 보상을 주지 않습니다. 업데이트 확인은 Google Play 인앱 업데이트를 사용합니다.</p>
+    <h2>6. 문의</h2>
+    <p>yu815kr@gmail.com</p>
+  </section>
+  <hr />
+  <section id="en" lang="en">
+    <h1>Malkkeum Cutout Privacy Policy</h1>
+    <p>App: Malkkeum Cutout · Package: com.wafflelabs.cutout<br />Operator: WaffleLabs<br />Contact: yu815kr@gmail.com<br />Effective date: 2027-01-02 (based on app version 1.0.10)</p>
+    <p>WaffleLabs explains how Malkkeum Cutout handles information. The app does not require an account, and we do not operate a server that receives user information.</p>
+    <h2>1. Photos</h2>
+    <p>The app reads only the photo you choose with the system photo picker, or a photo another app sends through Share. It does not read your whole gallery and does not request photo-read permission. Background removal runs on the device. The app does not send your photos to our servers or to an external background-removal service.</p>
+    <p>The photo and mask being edited may be stored temporarily in the app cache. If the app closes before you finish editing, this draft remains so you can resume later. It is deleted when you save the result, close the editor, or discard the draft from the home screen. Saving writes the result to the device gallery (Pictures/MalkkeumCutout). On Android 8–9 the app asks for storage permission on the first save. On Android 10 and later it saves through MediaStore. Sharing happens only when you tap Share.</p>
+    <h2>2. Segmentation model</h2>
+    <p>Background separation uses Google ML Kit Subject Segmentation. The model is provided on the device through Google Play services. According to Google’s ML Kit documentation, the ML Kit SDK may send device and app information and performance metrics to Google for diagnostics and usage analytics. The app does not upload the photo you selected.</p>
+    <p>If ML Kit Subject Segmentation is unavailable or cannot find a subject automatically, the app uses the MediaPipe Interactive Segmenter model included in the app to separate the subject you tap, entirely on your device. The photo, the location you tapped, and the resulting mask are not sent outside your device. However, the MediaPipe Tasks SDK sends performance and usage metrics of its APIs to Google to measure performance, check usage, debug, and maintain the service. See the <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks Privacy Notice</a>.</p>
+    <h2>3. Settings stored on the device</h2>
+    <p>Tutorial completion, theme, save format, brush settings, recent colors, ad-removal status, and save count stay in app storage. The app does not use Android Auto Backup.</p>
+    <p>The time you postponed an update (update_postponed_at) and whether you have seen the first-time tool guide on the result screen (editor_coach_seen) are also stored only in app storage. The postponement time prevents another update prompt for 24 hours.</p>
+    <h2>4. Ads, consent, and purchases</h2>
+    <p>The app uses Google AdMob. Before requesting ads, it checks consent with Google UMP where required. The Google Mobile Ads SDK may collect and share with Google your IP address, device or other identifiers (such as the Android advertising ID and app set ID), app interactions, and crash and performance diagnostics to serve, measure, and analyze ads and to prevent fraud. The app does not request device location permission, but Google may estimate your approximate location from your IP address. UMP may also send your IP address and consent choices to Google. In regions where ad privacy options are required, you can change your consent under ad privacy settings in the app settings. You can reset or delete your advertising ID in Android settings. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Removing ads is a one-time Google Play product (cutout_remove_ads). Google Play processes payment. We do not receive card details.</p>
+    <h2>5. Feedback, recommendations, and updates</h2>
+    <p>Feedback opens an email addressed to <a href="mailto:yu815kr@gmail.com">yu815kr@gmail.com</a> in your email app and is sent only if you send it yourself. The email includes the app name, feedback type, app version, Android version, and device manufacturer and model. Recommend to a friend shows the store link and a QR code and gives no reward. Update checks use Google Play in-app updates.</p>
+    <h2>6. Contact</h2>
+    <p>yu815kr@gmail.com</p>
+  </section>
+</body>
+</html>
